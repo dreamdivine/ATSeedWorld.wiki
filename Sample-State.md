@@ -71,8 +71,8 @@
           quantity: 1,
           seed_listing_id: s3
           },
-        b3: {
-          id: b3,
+        3: {
+          id: 3,
           userId: 3,
           quantity: 3,
           seed_listing_id: s1
