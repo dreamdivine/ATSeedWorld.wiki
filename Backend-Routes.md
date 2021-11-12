@@ -20,8 +20,8 @@
 
 ### `Reviews`
 + `GET /api/reviews` - returns reviews
-+ `POST /api/reviews` - creates a listing
-+ `PATCH /api/reviews/:id` - edit a listing
++ `POST /api/reviews` - creates a review
++ `PATCH /api/reviews/:id` - edit a review
 + `DELETE /api/reviews/:id` - delete a listing
 
 ### `basket`
