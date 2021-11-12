@@ -18,7 +18,7 @@
 + `GET /api/seedlistings` - returns relevant listings (filtered by `data/params`
 + `GET /api/seedlistings/:id` - returns listing
 
-### `Reviews`
+### `reviews`
 + `GET /api/reviews` - returns reviews
 + `POST /api/reviews` - creates a review
 + `PATCH /api/reviews/:id` - edit a review
