@@ -10,8 +10,8 @@
 + `/seed_listings`
   + `SeedListingIndex`
     + `SeedListIndexItem`
-+ `/listings/:listingId`
-  + `ListingShow`
++ `/seed_listings/:seed_listingId`
+  + `SeedListingShow`
 
 
 + `/reviews`
