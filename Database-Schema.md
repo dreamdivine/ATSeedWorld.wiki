@@ -24,6 +24,8 @@
 |-----------------|---------------|----------------------------------------|---|---|
 | `id`            | integer       | not null, indexed, unique, primary key |   |   |
 | `title`         | string        | not null                               |   |   |
+| `category`      | string        | not null                               |   |   |
+| `type `         | string        | not null                               |   |   |
 | `price`         | float         | not null                               |   |   |
 | `description`   | text          | not null                               |   |   |
 | `seed count`    | integer       | not null                               |   |   |
