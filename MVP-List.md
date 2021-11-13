@@ -24,16 +24,15 @@ ATSeedWorld is a clone of the website called rareseeds.com where people can purc
 + update the quantity if the user adds same seeds 
 + allow user to remove the seed from the bucket
 
-### 6. Allow the user to check out/purchase (November 29 to November 30,  2 days )
-+ ones purchases, the bucket must be empty
-+ purchases are stored in purchase history
-
-### 7. Users can search/look for specific seeds (December 1 to 2, 2 days)
+### 6. Users can search/look for specific seeds (November 29 to December 1, 3 days)
 + filter the seeds based on type
  
 ### Bonus
 + Wish list
 + user can create a wish list of seed
+    Allow the user to check out/purchase 
++ ones purchases, the bucket must be empty
++ purchases are stored in purchase history
 
 
 
