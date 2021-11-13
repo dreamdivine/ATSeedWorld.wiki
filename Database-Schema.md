@@ -22,9 +22,9 @@
 | **column name** | **data type** | **details**                            |   
 |-----------------|---------------|----------------------------------------|
 | `id`            | integer       | not null, indexed, unique, primary key |   
-| `title`         | string        | not null                               |   
-| `category`      | string        | not null                               |   
-| `type `         | string        | not null                               |   
+| `title`         | string        | not null, indexed                      |   
+| `category`      | string        | not null, indexed                      |   
+| `type `         | string        | not null, indexed                      |   
 | `price`         | float         | not null                               |   
 | `description`   | text          | not null                               |   
 | `seed_count`    | integer       | not null                               |   
@@ -34,7 +34,7 @@
 
 + index on `buyer_id`
 + `buyer_id` references `user`
-+ has_many reviews
++ has_many `reviews`
 
 # `basket`
 
@@ -42,7 +42,7 @@
 |-------------------|---------------|----------------------------------------|
 | `id`              | integer       | not null, indexed, unique, primary key |   
 | `quantity`        | datetime      | not null                               |   
-| `buyer_id.      ` | integer       | not null, indexed, foreign key         |   
+| `buyer_id`        | integer       | not null, indexed, foreign key         |   
 | `listing_id`      | integer       | not null, indexed, foreign key         |   
 | `updated_at`      | datetime      | not null                               |   
 | `created_at`      | datetime      | not null                               |   
@@ -50,6 +50,7 @@
 + `buyer_id` references `users`
 + index on `buyer_id` 
 + index on `listing_id`
++ has_many `listings`
 + `listing_id` references `listing`
 
 # `review`
