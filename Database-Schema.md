@@ -36,7 +36,7 @@
 + `buyer_id` references `user`
 + has_many `reviews`
 
-# `basket`
+# `basket_items`
 
 | **column name**   | **data type** | **details**                            |   
 |-------------------|---------------|----------------------------------------|
