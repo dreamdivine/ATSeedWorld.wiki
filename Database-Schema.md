@@ -48,7 +48,7 @@
 | `created_at`      | datetime      | not null                               |   
 
 + `user_id` references `users`
-+ index on `buyer_id` 
++ index on `user_id` 
 + index on `listing_id`
 + has_many `listings`
 + `listing_id` references `listing`
