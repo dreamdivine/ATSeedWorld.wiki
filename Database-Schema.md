@@ -28,7 +28,7 @@
 | `price`         | float         | not null                               |   
 | `description`   | text          | not null                               |   
 | `seed_count`    | integer       | not null                               |   
-| `buyer_id`      | integer       | not null, indexed, unique, foreign key |   
+| `user_id`       | integer       | not null, indexed, unique, foreign key |   
 | `updated_at`    | datetime      | not null                               |   
 | `created_at`    | datetime      | not null                               |   
 
