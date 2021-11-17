@@ -15,7 +15,7 @@
 + index on `username, unique: true`
 + index on `email, unique: true`
 + index on `session_token, unique: true`
-+ has_many `wishList`, `listing` and `reviews`
++ has_many `wishLists`, `listings` and `reviews`
 
 # `listings`
 
@@ -39,7 +39,7 @@
 |-------------------|---------------|----------------------------------------|
 | `id`              | integer       | not null, indexed, unique, primary key |   
 | `quantity`        | datetime      | not null                               |   
-| `user_id`        | integer       | not null, indexed, foreign key         |   
+| `user_id`        | integer       | not null, indexed, foreign key          |   
 | `listing_id`      | integer       | not null, indexed, foreign key         |   
 | `updated_at`      | datetime      | not null                               |   
 | `created_at`      | datetime      | not null                               |   
