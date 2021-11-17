@@ -13,18 +13,13 @@
 + `POST /api/session` -log in
 + `DELETE /api/session` -log out
 
-### `seed_listing`
+### `listings`
 
 + `GET /api/seedlistings` - returns relevant listings (filtered by `data/params`
 + `GET /api/seedlistings/:id` - returns listing
 
-### `reviews`
-+ `GET /api/reviews` - returns reviews
-+ `POST /api/reviews` - creates a review
-+ `PATCH /api/reviews/:id` - edit a review
-+ `DELETE /api/reviews/:id` - delete a listing
 
 ### `basket`
 + `GET /api/basket` - returns items in the basket
-+ `DELETE /api/basket/:id` = delete item in the basket
++ `DELETE /api/basket/` = delete item in the basket
  
