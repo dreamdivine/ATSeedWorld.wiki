@@ -42,12 +42,12 @@
 |-------------------|---------------|----------------------------------------|
 | `id`              | integer       | not null, indexed, unique, primary key |   
 | `quantity`        | datetime      | not null                               |   
-| `buyer_id`        | integer       | not null, indexed, foreign key         |   
+| `user_id`        | integer       | not null, indexed, foreign key         |   
 | `listing_id`      | integer       | not null, indexed, foreign key         |   
 | `updated_at`      | datetime      | not null                               |   
 | `created_at`      | datetime      | not null                               |   
 
-+ `buyer_id` references `users`
++ `user_id` references `users`
 + index on `buyer_id` 
 + index on `listing_id`
 + has_many `listings`
