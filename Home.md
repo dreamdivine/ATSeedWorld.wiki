@@ -1,4 +1,6 @@
 Welcome to the ATSeedWorld wiki!
+ATSeedWorld is a clone of the website called rareseeds.com where people can find variety of seed, add them in basket for purchase, review and rate them. 
+
 
 [ATSeedWorld Live]()
 
