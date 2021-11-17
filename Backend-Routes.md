@@ -16,10 +16,9 @@
 ### `listings`
 
 + `GET /api/listings` - returns relevant listings (filtered by `data/params`)
-+ `GET /api/listings/:id` - returns listing
++ `GET /api/listings/:id` - returns listing and its reviews
 
 ### `reviews`
-+ `GET /api/listings/:listing_id/reviews` - return review on the listing
 + `POST /api/reviews` - create new review on the listing
 + `DELETE /api/reviews/:id` - allows user to delete the review if they are the author of the review
  
