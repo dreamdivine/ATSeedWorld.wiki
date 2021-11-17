@@ -31,7 +31,6 @@
 | `updated_at`    | datetime      | not null                               |   
 | `created_at`    | datetime      | not null                               |   
 
-+ index on `user_id`
 + has_many `reviews`
 
 # `basket_items`
