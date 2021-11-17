@@ -1,4 +1,4 @@
-# `user`
+# `users`
 
 | **column name**   | **data type** | **details**                 |   
 |-------------------|---------------|-----------------------------|
@@ -15,9 +15,9 @@
 + index on `username, unique: true`
 + index on `email, unique: true`
 + index on `session_token, unique: true`
-+ has_many `wishList, listing and reviews`
++ has_many `wishList`, `listing` and `reviews`
 
-# `listing`
+# `listings`
 
 | **column name** | **data type** | **details**                            |   
 |-----------------|---------------|----------------------------------------|
@@ -28,12 +28,10 @@
 | `price`         | float         | not null                               |   
 | `description`   | text          | not null                               |   
 | `seed_count`    | integer       | not null                               |   
-| `user_id`       | integer       | not null, indexed, unique, foreign key |   
 | `updated_at`    | datetime      | not null                               |   
 | `created_at`    | datetime      | not null                               |   
 
 + index on `user_id`
-+ `user_id` references `user`
 + has_many `reviews`
 
 # `basket_items`
@@ -53,7 +51,7 @@
 + has_many `listings`
 + `listing_id` references `listing`
 
-# `review`
+# `reviews`
 
 | **column name** | **data type** | **details**                            |   
 |-----------------|---------------|----------------------------------------|
