@@ -25,14 +25,14 @@
           }
         },
       
-      seed-listings: {
+      listings: {
           1: {
             id: 1,
             title: "CHOCOLATE CHERRY SUNFLOWER",
             price:  4,
             category: flower,
             type: "sunflower",
-            seed_count: 10,
+            seedCount: 10,
             description: 'Enter an alternate galaxy when you step into the Chocolate Cherry sunflower patch. The petals range from deep 
             obsidian to rich chocolate and black cherry and burst forth from deep onyx centers like a supernova.'
             }, 
@@ -42,7 +42,7 @@
             price:  3,
             type: "marigold",
             category: "flower",
-            seed_count: 10,
+            seedCount: 10,
             description: 'The brightest orange marigolds we have seen! This massive and magnificent marigold was selected by the late, Kees 
             Sahin, a famous Dutch flower breeder. Sahin had set out to select the most vivid orange color to make a truly memorable 
             marigold, the result is a high octane tangerine bloom that really pops! ',
@@ -53,6 +53,7 @@
             price:  30,
             type: "sunflower",
             category: flower,
+            seedCount: 10,
             description: 'Stately branching plants reaching 5-6 feet tall are covered with dozens of ornamental blooms. Red to red-orange 
             single flowers are highlighted with a hint of yellow around the centers. Blooms over a very long season, attracting bees and 
             butterflies. Later, the tiny seeds attract birds.',
@@ -63,41 +64,41 @@
           id: 1,
           userId: 1,
           quantity: 3,
-          seed_listingId: s1,
+          listingId: s1,
           },
         2: {
           id: 2,
           userId: 2,
           quantity: 1,
-          seed_listing_id: s3
+          listingId: s3
           },
         3: {
           id: 3,
           userId: 3,
           quantity: 3,
-          seed_listing_id: s1
+          listingId: s1
         }
       },
       reviews: {
         1: {
           id: 1,
           body: "bad germination rate",
-          buyerId: 1,
-          seed_listingId: 1,
+          userId: 1,
+          listingId: 1,
           rating: 1
         },
         2: {
           id: 2,
           body: "50% germination rate",
           userId: 2,
-          seed_listingId: 2,
+          listingId: 2,
           rating: 2,
         },
         3: {
           id: 3,
           body: "great germination rate; i am very surprised",
           userId: 3,
-          seed_listingId: 3,
+          listingId: 3,
           rating: 5 
         }
       }
