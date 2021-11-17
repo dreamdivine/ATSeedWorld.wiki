@@ -6,7 +6,7 @@
 + `/signup`
   + `SessionForm`
 + `/users/:userId`
-  + `ProfileComponent`
+  + `Profile`
 + `/seed_listings`
   + `SeedListingIndex`
     + `SeedListIndexItem`
