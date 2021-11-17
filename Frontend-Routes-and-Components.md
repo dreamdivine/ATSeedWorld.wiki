@@ -2,34 +2,24 @@
 + `/`
   + `Splash`
 + `/login`
-  + `SessionForm`
+  + `loginForm`
 + `/signup`
-  + `SessionForm`
+  + `signupForm`
 + `/users/:userId`
   + `Profile`
-+ `/seed_listings`
-  + `SeedListingIndex`
-    + `SeedListIndexItem`
-+ `/seed_listings/:seed_listingId`
-  + `SeedListingShow`
++ `/listings`
+  + `listingIndex`
+    + `listIndexItem`
++ `/listings/:listingId`
+  + `listingShow`
+  + `reviewShow`
+  + `reviewDelete`
 
-
-+ `/reviews`
-  + `ReviewIndex`
-    + `ReviewIndexItem`
 + `/reviews/new`
   + `ReviewForm`
-+ `/reviews/:reviewId`
-  + `ReviewShow`
-+ `/reviews/:reviewId/edit`
-  + `ReviewEdit`
 
-+ `/bucket`
-  + `BucketIndex`
-    + `BucketIndexItem`
-+ `/buckets/new`
-  + `BucketForm`
-+ `/buckets/:bucketId`
-  + `BucketShow`
-+ `/bucket/:bucketId/edit`
++ `/search`
+  + `listingIndex`
+
++ `/bucket/edit`
   + `BucketEdit`
