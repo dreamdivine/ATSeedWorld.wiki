@@ -19,11 +19,12 @@
 + `GET /api/listings/:id` - returns listing
 
 ### `reviews`
-+ `GET /api/reviews` - return review on the listing
++ `GET /api/listings/:listing_id/reviews` - return review on the listing
 + `POST /api/reviews` - create new review on the listing
-+ `DELETE /api/reviews/:id` - allows user to delete the review if they are the author of the review. 
++ `DELETE /api/reviews/:id` - allows user to delete the review if they are the author of the review.
+ 
 
-### `basket`
-+ `GET /api/basket` - returns items in the basket
+### `basket_items`
++ `GET /api/users/:user_id/basket_items` - returns all the basket_item for particular user_id.
 + `DELETE /api/basket/listingId` = delete listing from the basket
  
