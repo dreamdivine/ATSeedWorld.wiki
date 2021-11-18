@@ -26,6 +26,8 @@ ATSeedWorld is a clone of the website called rareseeds.com where people can purc
 
 ### 6. Users can search/look for specific seeds (November 29 to December 1, 3 days)
 + filter the seeds based on type
+
+### 7. Production README (December 2, 1 day)
  
 ### Bonus
 + Wish list
