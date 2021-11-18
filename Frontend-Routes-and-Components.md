@@ -3,12 +3,12 @@
   + `Home`
   + `HomeNavBar`
      + `LeftNavBar`
-    + `signIn`
-    + `createAccount`
-    + `ItemsBucket`
-   + `RightNavBar`
-    + `HomeLink`
-    +  `SearchBar`
+       + `signIn`
+       + `createAccount`
+       + `ItemsBucket`
+    + `RightNavBar`
+       + `HomeLink`
+       + `SearchBar`
   + `listingIndex`
    + `listIndexItem` 
     + `bucketForm` 
