@@ -2,7 +2,7 @@
 + `/`
   + `Home`
   + `HomeNavBar`
-   - `LeftNavBar`
+     + `LeftNavBar`
     + `signIn`
     + `createAccount`
     + `ItemsBucket`
