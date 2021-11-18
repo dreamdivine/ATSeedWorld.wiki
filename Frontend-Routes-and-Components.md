@@ -70,12 +70,13 @@
   + `reviewDelete`
 
 + `/bucket/edit`
-  + `HomeNavBar`
-   + `LeftNavBar`
-    + `signIn`
-    + `createAccount`
-    + `ItemsBucket`
-   + `RightNavBar`
-    + `HomeLink`
-    +  `SearchBar` 
+ 
   + `BucketEditForm`
+  + `HomeNavBar`
+     + `LeftNavBar`
+       + `signIn`
+       + `createAccount`
+       + `ItemsBucket`
+     + `RightNavBar`
+       + `HomeLink`
+       + `SearchBar`
