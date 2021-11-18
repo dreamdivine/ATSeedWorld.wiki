@@ -10,8 +10,8 @@
        + `HomeLink`
        + `SearchBar`
   + `listingIndex`
-   + `listIndexItem` 
-    + `bucketForm` 
+    + `listIndexItem` 
+      + `bucketForm` 
  
 + `/signIn`
   + `HomeNavBar`
