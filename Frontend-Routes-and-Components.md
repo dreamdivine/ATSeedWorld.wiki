@@ -3,54 +3,54 @@
   + `Home`
   + `HomeNavBar`
      + `LeftNavBar`
-       + `signIn`
-       + `createAccount`
+       + `SignIn`
+       + `CreateAccount`
        + `ItemsBucket`
     + `RightNavBar`
        + `HomeLink`
        + `SearchBar`
-  + `listingIndex`
-    + `listIndexItem` 
-      + `bucketForm` 
+  + `ListingIndex`
+    + `ListIndexItem` 
+      + `BucketForm` 
  
 + `/signIn`
   + `HomeNavBar`
      + `LeftNavBar`
-       + `signIn`
-       + `createAccount`
+       + `SignIn`
+       + `CreateAccount`
        + `ItemsBucket`
      + `RightNavBar`
        + `HomeLink`
        + `SearchBar`
-  + `signInForm`
-  + `createAccount`
+  + `SignInForm`
+  + `CreateAccount`
   
 + `/createAccount`
   + `HomeNavBar`
      + `LeftNavBar`
-       + `signIn`
-       + `createAccount`
+       + `SignIn`
+       + `CreateAccount`
        + `ItemsBucket`
      + `RightNavBar`
        + `HomeLink`
        + `SearchBar`
-  + `createAccountForm`
-  + `signInForm`
+  + `CreateAccountForm`
+  + `SignInForm`
   
 
 + `/listingTitle`
   + `HomeNavBar`
      + `LeftNavBar`
-       + `signIn`
-       + `createAccount`
+       + `SignIn`
+       + `CreateAccount`
        + `ItemsBucket`
      + `RightNavBar`
        + `HomeLink`
        + `SearchBar`
-  + `listingShow`
-  + `reviewShow`
-  + `reviewForm`
-  + `reviewDelete`
+  + `ListingShow`
+  + `ReviewShow`
+  + `ReviewForm`
+  + `ReviewDelete`
 
 + `/reviews/new`
   + `ReviewForm`
@@ -58,25 +58,26 @@
 + `/search`
   + `HomeNavBar`
      + `LeftNavBar`
-       + `signIn`
-       + `createAccount`
+       + `SignIn`
+       + `CreateAccount`
        + `ItemsBucket`
      + `RightNavBar`
        + `HomeLink`
        + `SearchBar`
-  + `listingShow`
-  + `reviewShow`
-  + `reviewForm`
-  + `reviewDelete`
+  + `ListingShow`
+  + `ReviewShow`
+  + `ReviewForm`
+  + `ReviewDelete`
 
 + `/bucket/edit`
  
   + `BucketEditForm`
   + `HomeNavBar`
      + `LeftNavBar`
-       + `signIn`
-       + `createAccount`
+       + `SignIn`
+       + `CreateAccount`
        + `ItemsBucket`
      + `RightNavBar`
        + `HomeLink`
        + `SearchBar`
+  + `BucketListSummary`
