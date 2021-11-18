@@ -16,12 +16,12 @@
 + `/signIn`
   + `HomeNavBar`
    + `LeftNavBar`
-    + `signIn`
-    + `createAccount`
-    + `ItemsBucket`
+       + `signIn`
+       + `createAccount`
+       + `ItemsBucket`
    + `RightNavBar`
-    + `HomeLink`
-    +  `SearchBar`
+       + `HomeLink`
+       + `SearchBar`
   + `signInForm`
   + `createAccount`
   
