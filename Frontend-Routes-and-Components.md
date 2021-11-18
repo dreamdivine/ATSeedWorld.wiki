@@ -15,11 +15,11 @@
  
 + `/signIn`
   + `HomeNavBar`
-   + `LeftNavBar`
+     + `LeftNavBar`
        + `signIn`
        + `createAccount`
        + `ItemsBucket`
-   + `RightNavBar`
+     + `RightNavBar`
        + `HomeLink`
        + `SearchBar`
   + `signInForm`
@@ -27,26 +27,26 @@
   
 + `/createAccount`
   + `HomeNavBar`
-   + `LeftNavBar`
-    + `signIn`
-    + `createAccount`
-    + `ItemsBucket`
-   + `RightNavBar`
-    + `HomeLink`
-    +  `SearchBar`
+     + `LeftNavBar`
+       + `signIn`
+       + `createAccount`
+       + `ItemsBucket`
+     + `RightNavBar`
+       + `HomeLink`
+       + `SearchBar`
   + `createAccountForm`
   + `signInForm`
   
 
 + `/listingTitle`
   + `HomeNavBar`
-   + `LeftNavBar`
-    + `signIn`
-    + `createAccount`
-    + `ItemsBucket`
-   + `RightNavBar`
-    + `HomeLink`
-    +  `SearchBar`
+     + `LeftNavBar`
+       + `signIn`
+       + `createAccount`
+       + `ItemsBucket`
+     + `RightNavBar`
+       + `HomeLink`
+       + `SearchBar`
   + `listingShow`
   + `reviewShow`
   + `reviewForm`
