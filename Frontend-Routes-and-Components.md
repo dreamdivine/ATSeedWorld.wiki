@@ -56,7 +56,18 @@
   + `ReviewForm`
 
 + `/search`
-  + `listingIndex`
+  + `HomeNavBar`
+     + `LeftNavBar`
+       + `signIn`
+       + `createAccount`
+       + `ItemsBucket`
+     + `RightNavBar`
+       + `HomeLink`
+       + `SearchBar`
+  + `listingShow`
+  + `reviewShow`
+  + `reviewForm`
+  + `reviewDelete`
 
 + `/bucket/edit`
   + `HomeNavBar`
