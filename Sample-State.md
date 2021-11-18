@@ -6,21 +6,19 @@
             id: 1,
             email: "Omar@gmail.com",
             firstName: "Omar",
-            lastName: "Soriano"
+            lastName: "Soriano",
           },
           2: {
             id: 2,
             email: "Rashmi@gmail.com",
             firstName: "Rashmi",
             lastName: "Tuladhar",
-            username: "Rashmi",
             },
           3: {
             id: 3,
             email: "Anusha@gmail.com",
             firstName: "Anusha",
             lastName: "Tuladhar",
-            username: "Anusha",
           }
         },
       
