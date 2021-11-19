@@ -20,11 +20,12 @@
 
 ### `reviews`
 + `POST /api/reviews` - create new review on the listing
-+ `DELETE /api/reviews/:id` - allows user to delete the review if they are the author of the review
++ `DELETE /api/reviews/:reviewId` - allows user to delete the review if they are the author of the review
++ `PATCH /api/reviews/:id` - allows user to edit the review they wrote
  
-
 ### `basket_items`
 + `GET /api/users/:user_id/basket_items` - returns all the basket_item for particular user_id
 + `POST /api/users/:user_id/basket_items/new` - add new item to the basket 
-+ `DELETE /api/basket_items/:id` - delete item from the basket
++ `DELETE /api/basket_items/:basketId` - delete item from the basket
++ `PATCH /api/basket_items`/:id - user can edit items in the basket
  
