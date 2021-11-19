@@ -27,5 +27,5 @@
 + `GET /api/users/:user_id/basket_items` - returns all the basket_item for particular user_id
 + `POST /api/users/:user_id/basket_items/new` - add new item to the basket 
 + `DELETE /api/basket_items/:basketId` - delete item from the basket
-+ `PATCH /api/basket_items`/:id - user can edit items in the basket
++ `PATCH /api/basket_items/:id` - user can edit items in the basket
  
