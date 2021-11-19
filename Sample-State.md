@@ -7,18 +7,21 @@
             email: "Omar@gmail.com",
             firstName: "Omar",
             lastName: "Soriano",
+            basket: [1, 2, 3]
           },
           2: {
             id: 2,
             email: "Rashmi@gmail.com",
             firstName: "Rashmi",
             lastName: "Tuladhar",
+            basket: [4, 5, 6]
             },
           3: {
             id: 3,
             email: "Anusha@gmail.com",
             firstName: "Anusha",
             lastName: "Tuladhar",
+            basket: [3, 2, 1]
           }
         },
       
