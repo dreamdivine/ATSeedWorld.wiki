@@ -18,17 +18,15 @@
   + `HomeNavBar`
      + `SearchBar`
      + `ItemsBucket`
-  + `forms`
-     + `CreateAccountForm`
+  + `CreateAccountForm`
      + `SignInForm`
   
-+ `/listingTitle`
++ `/:id/:listingTitle`
   + `HomeNavBar`
      + `SearchBar`
      + `ItemsBucket`
   + `ListingShow`
      + `ReviewShow`
-     + `ReviewForm`
 
 + `/reviews/new`
   + `ReviewForm`
@@ -37,10 +35,10 @@
   + `HomeNavBar`
      + `SearchBar`
      + `ItemsBucket`
-  + `ListingShow`
-     + `ReviewShow`
-     + `ReviewForm`
-
+  + `ListingIndex`
+    + `ListIndexItem` 
+      + `BucketForm` 
+ 
 + `/bucket`
   + `HomeNavBar`
      + `SearchBar`
