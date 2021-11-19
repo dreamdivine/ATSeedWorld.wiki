@@ -2,51 +2,30 @@
 + `/`
   + `Home`
   + `HomeNavBar`
-     + `LeftNavBar`
-       + `SignIn`
-       + `CreateAccount`
-       + `ItemsBucket`
-    + `RightNavBar`
-       + `HomeLink`
-       + `SearchBar`
+     + `SearchBar`
+     + `ItemsBucket`
   + `ListingIndex`
     + `ListIndexItem` 
       + `BucketForm` 
  
 + `/signIn`
   + `HomeNavBar`
-     + `LeftNavBar`
-       + `SignIn`
-       + `CreateAccount`
-       + `ItemsBucket`
-     + `RightNavBar`
-       + `HomeLink`
-       + `SearchBar`
+     + `SearchBar`
+     + `ItemsBucket`
   + `SignInForm`
   + `CreateAccount`
   
 + `/createAccount`
   + `HomeNavBar`
-     + `LeftNavBar`
-       + `SignIn`
-       + `CreateAccount`
-       + `ItemsBucket`
-     + `RightNavBar`
-       + `HomeLink`
-       + `SearchBar`
+     + `SearchBar`
+     + `ItemsBucket`
   + `CreateAccountForm`
   + `SignInForm`
   
-
 + `/listingTitle`
   + `HomeNavBar`
-     + `LeftNavBar`
-       + `SignIn`
-       + `CreateAccount`
-       + `ItemsBucket`
-     + `RightNavBar`
-       + `HomeLink`
-       + `SearchBar`
+     + `SearchBar`
+     + `ItemsBucket`
   + `ListingShow`
   + `ReviewShow`
   + `ReviewForm`
@@ -57,27 +36,16 @@
 
 + `/search`
   + `HomeNavBar`
-     + `LeftNavBar`
-       + `SignIn`
-       + `CreateAccount`
-       + `ItemsBucket`
-     + `RightNavBar`
-       + `HomeLink`
-       + `SearchBar`
+     + `SearchBar`
+     + `ItemsBucket`
   + `ListingShow`
   + `ReviewShow`
   + `ReviewForm`
   + `ReviewDelete`
 
 + `/bucket/edit`
- 
   + `BucketEditForm`
   + `HomeNavBar`
-     + `LeftNavBar`
-       + `SignIn`
-       + `CreateAccount`
-       + `ItemsBucket`
-     + `RightNavBar`
-       + `HomeLink`
-       + `SearchBar`
+     + `SearchBar`
+     + `ItemsBucket`
   + `BucketListSummary`
