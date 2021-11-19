@@ -12,8 +12,8 @@
 | `created_at`      | datetime      | null false                  |   
 | `update_at`       | datetime      | null false                  |   
 
-`has_many bucket_items`
-`has_many reviews`
++ `has_many bucket_items`
++ `has_many reviews`
 
 # `listings`
 
@@ -29,8 +29,8 @@
 | `updated_at`    | datetime      | not null                               |   
 | `created_at`    | datetime      | not null                               |   
 
-`has_many basket_items`
-`has_many reviews`
++ `has_many basket_items`
++ `has_many reviews`
 
 # `basket_items`
 
