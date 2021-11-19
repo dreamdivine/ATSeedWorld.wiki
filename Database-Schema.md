@@ -12,9 +12,6 @@
 | `created_at`      | datetime      | null false                  |   
 | `update_at`       | datetime      | null false                  |   
 
-+ index on `username, unique: true`
-+ index on `email, unique: true`
-+ index on `session_token, unique: true`
 
 # `listings`
 
@@ -43,10 +40,8 @@
 | `created_at`      | datetime      | not null                               |   
 
 + `user_id` references `users`
-+  index on `user_id` 
 
 + `listing_id` references `listing`
-+  index on `listing_id`
     
 # `reviews`
   
@@ -61,10 +56,10 @@
 | `created_at`    | datetime      | not null                               |   
 
 + `user_id` references `user`
-+  index on `user_id` 
+
   
 + `listing_id` references `listing`
-+  index on `listing_id` 
+
   
 
 
