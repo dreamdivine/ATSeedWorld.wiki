@@ -12,6 +12,8 @@
 | `created_at`      | datetime      | null false                  |   
 | `update_at`       | datetime      | null false                  |   
 
+`has_many bucket_items`
+`has_many reviews`
 
 # `listings`
 
@@ -27,8 +29,10 @@
 | `updated_at`    | datetime      | not null                               |   
 | `created_at`    | datetime      | not null                               |   
 
+`has_many basket_items`
+`has_many reviews`
 
-# `basket`
+# `basket_items`
 
 | **column name**   | **data type** | **details**                            |   
 |-------------------|---------------|----------------------------------------|
@@ -40,8 +44,10 @@
 | `created_at`      | datetime      | not null                               |   
 
 + `user_id` references `users`
+    + `belongs_to user`
 
 + `listing_id` references `listing`
+    + `belongs_to listing`
     
 # `reviews`
   
@@ -56,9 +62,9 @@
 | `created_at`    | datetime      | not null                               |   
 
 + `user_id` references `user`
-
-  
+    + `belongs_to user`
 + `listing_id` references `listing`
+    + `belongs_to listing`
 
   
 
