@@ -13,23 +13,22 @@
      + `SearchBar`
      + `ItemsBucket`
   + `SignInForm`
-  + `CreateAccount`
   
 + `/createAccount`
   + `HomeNavBar`
      + `SearchBar`
      + `ItemsBucket`
-  + `CreateAccountForm`
-  + `SignInForm`
+  + `forms`
+     + `CreateAccountForm`
+     + `SignInForm`
   
 + `/listingTitle`
   + `HomeNavBar`
      + `SearchBar`
      + `ItemsBucket`
   + `ListingShow`
-  + `ReviewShow`
-  + `ReviewForm`
-  + `ReviewDelete`
+     + `ReviewShow`
+     + `ReviewForm`
 
 + `/reviews/new`
   + `ReviewForm`
@@ -39,13 +38,12 @@
      + `SearchBar`
      + `ItemsBucket`
   + `ListingShow`
-  + `ReviewShow`
-  + `ReviewForm`
-  + `ReviewDelete`
+     + `ReviewShow`
+     + `ReviewForm`
 
-+ `/bucket/edit`
-  + `BucketEditForm`
++ `/bucket`
   + `HomeNavBar`
      + `SearchBar`
      + `ItemsBucket`
+  + `BucketEditForm`
   + `BucketListSummary`
