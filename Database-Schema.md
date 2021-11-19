@@ -15,7 +15,6 @@
 + index on `username, unique: true`
 + index on `email, unique: true`
 + index on `session_token, unique: true`
-+ has_many `wishLists`, `listings` and `reviews`
 
 # `listings`
 
@@ -31,27 +30,26 @@
 | `updated_at`    | datetime      | not null                               |   
 | `created_at`    | datetime      | not null                               |   
 
-+ has_many `reviews`
 
-# `basket_items`
+# `basket`
 
 | **column name**   | **data type** | **details**                            |   
 |-------------------|---------------|----------------------------------------|
 | `id`              | integer       | not null, indexed, unique, primary key |   
 | `quantity`        | datetime      | not null                               |   
-| `user_id`        | integer       | not null, indexed, foreign key          |   
+| `user_id`         | integer       | not null, indexed, foreign key         |   
 | `listing_id`      | integer       | not null, indexed, foreign key         |   
 | `updated_at`      | datetime      | not null                               |   
 | `created_at`      | datetime      | not null                               |   
 
 + `user_id` references `users`
-+ index on `user_id` 
-+ index on `listing_id`
-+ has_many `listings`
++  index on `user_id` 
+
 + `listing_id` references `listing`
-
++  index on `listing_id`
+    
 # `reviews`
-
+  
 | **column name** | **data type** | **details**                            |   
 |-----------------|---------------|----------------------------------------|
 | `id`            | integer       | not null, indexed, unique, primary key |   
@@ -63,8 +61,11 @@
 | `created_at`    | datetime      | not null                               |   
 
 + `user_id` references `user`
++  index on `user_id` 
+  
 + `listing_id` references `listing`
-+ index on `user_id`
-+ index on `listing_id`
++  index on `listing_id` 
+  
+
 
 
