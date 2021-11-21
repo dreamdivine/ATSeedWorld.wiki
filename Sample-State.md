@@ -31,7 +31,7 @@
             title: "CHOCOLATE CHERRY SUNFLOWER",
             price:  4,
             category: flower,
-            type: "sunflower",
+            kind: "sunflower",
             seedCount: 10,
             description: 'Enter an alternate galaxy when you step into the Chocolate Cherry sunflower patch. The petals range from deep 
             obsidian to rich chocolate and black cherry and burst forth from deep onyx centers like a supernova.'
@@ -40,7 +40,7 @@
             id: 2,
             title: "KEE'S ORANGE MARIGOLD",
             price:  3,
-            type: "marigold",
+            kind: "marigold",
             category: "flower",
             seedCount: 10,
             description: 'The brightest orange marigolds we have seen! This massive and magnificent marigold was selected by the late, Kees 
@@ -51,7 +51,7 @@
             id: 3,
             title: "RED SUN SUNFLOWER",
             price:  30,
-            type: "sunflower",
+            kind: "sunflower",
             category: flower,
             seedCount: 10,
             description: 'Stately branching plants reaching 5-6 feet tall are covered with dozens of ornamental blooms. Red to red-orange 
