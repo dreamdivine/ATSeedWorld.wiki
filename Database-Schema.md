@@ -21,7 +21,7 @@
 | `id`            | integer       | not null, indexed, unique, primary key |   
 | `title`         | string        | not null, indexed                      |   
 | `category`      | string        | not null, indexed                      |   
-| `type `         | string        | not null, indexed                      |   
+| `kind`          | string        | not null, indexed                      |   
 | `price`         | float         | not null                               |   
 | `description`   | text          | not null                               |   
 | `seed_count`    | integer       | not null                               |   
