@@ -36,7 +36,7 @@
 | **column name**   | **data type** | **details**                            |   
 |-------------------|---------------|----------------------------------------|
 | `id`              | integer       | not null, indexed, unique, primary key |   
-| `quantity`        | datetime      | not null                               |   
+| `quantity`        | integer       | not null                               |   
 | `user_id`         | integer       | not null, indexed, foreign key         |   
 | `listing_id`      | integer       | not null, indexed, foreign key         |   
 | `updated_at`      | datetime      | not null                               |   
